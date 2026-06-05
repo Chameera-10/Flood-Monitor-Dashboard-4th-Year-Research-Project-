@@ -7,14 +7,14 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![npm](https://img.shields.io/badge/npm-Latest-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com)
 
-A modern, real-time Flood Monitoring Dashboard designed to monitor water levels, rainfall, flood risk alerts, and environmental conditions. The system provides an intuitive and responsive interface for authorities, disaster management teams, and communities to track flood-related data and make informed decisions.
+Flood Monitor Dashboard is my 4th year research project in Rajarata University of Sri Lanka. A modern, real-time Flood Monitoring Dashboard designed to monitor water levels, rainfall, flood risk alerts, and environmental conditions. The system provides an intuitive and responsive interface for authorities, disaster management teams, and communities to track flood-related data and make informed decisions.
 
 ## 📱 Dashboard Preview
 <p align="center">
-  <img src="src/assets/screenshots/login.png"  width="500" alt="login">
-  <img src="src/assets/screenshots/register.png" width="500" alt="register">
-  <img src="src/assets/screenshots/dashboard.png" width="500" alt="dashboard">
-  <img src="src/assets/screenshots/rainfall.png" width="500" alt="rainfall">
+  <img src="front-end/src/assets/screenshots/login.png"  width="500" alt="login">
+  <img src="front-end/src/assets/screenshots/register.png" width="500" alt="register">
+  <img src="front-end/src/assets/screenshots/dashboard.png" width="500" alt="dashboard">
+  <img src="front-end/src/assets/screenshots/rainfall.png" width="500" alt="rainfall">
 </p>
 
 <p align="center">
@@ -118,30 +118,21 @@ A modern, real-time Flood Monitoring Dashboard designed to monitor water levels,
 ## 📂 Project Structure
 
 ```text
-src/
-├── assets/
-├── components/
-│   ├── Topbar.jsx
-│   ├── Sidebar.jsx
-│   ├── Topcard.jsx
-│   ├── WaterLevel_Card.jsx
-│   ├── RainfallChart.jsx
-│   ├── Rainfall_Card.jsx
-│   ├── Notification.jsx
-│   ├── LocationBreakdown.jsx
-│   └── Profile.jsx
+Flood-Monitor-Dashboard-4th-Year-Research-Project-
+├── front-end/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.js
 │
-├── pages/
-│   ├── Dashboard.jsx
-│   ├── FloodAlerts.jsx
-│   ├── RainfallAnalytics.jsx
-│   ├── Users.jsx
-│   ├── Settings.jsx
-│   ├── Login.jsx
-│   └── RegisterPage.jsx
+├── back-end/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   ├── package.json
+│   └── server.js
 │
-├── App.jsx
-└── main.jsx
+└── README.md
 ```
 
 ---
@@ -150,10 +141,10 @@ src/
 
 Before running this project, make sure you have:
 
-* Node.js (v18 or higher)
-* npm or yarn
-* Visual Studio Code
-* Git
+- Node.js (v18 or higher)
+- npm or yarn
+- Visual Studio Code
+- Git
 
 ---
 
@@ -165,51 +156,77 @@ Before running this project, make sure you have:
 git clone https://github.com/Chameera-10/Flood-Monitor-Dashboard-4th-Year-Research-Project-.git
 ```
 
-### 2. Navigate to Project Directory
+### 2. Navigate to the Project Directory
 
 ```bash
-cd flood-dashboard
+cd Flood-Monitor-Dashboard-4th-Year-Research-Project-
 ```
 
-### 3. Install Dependencies
+---
+
+## 🎨 Frontend Setup
 
 ```bash
+cd front-end
+
 npm install
-```
 
-### 4. Start Development Server
-
-```bash
 npm run dev
 ```
 
-### 5. Build for Production
+Frontend runs on:
 
-```bash
-npm run build
+```text
+http://localhost:5173
 ```
 
 ---
 
-## 🌍 Use Cases
+## ⚙️ Backend Setup
 
-* Disaster Management Authorities
-* Environmental Monitoring Agencies
-* Local Government Organizations
-* Emergency Response Teams
-* Research & Academic Projects
-* Smart City Monitoring Systems
+```bash
+cd back-end
+
+npm install
+
+npm start
+```
+
+Backend API runs on:
+
+```text
+http://localhost:5000
+```
 
 ---
 
-## 🔮 Future Enhancements
+## 👥 Team Responsibilities
 
-* IoT Sensor Integration
-* Live Weather API Integration
-* SMS & Email Alert System
-* AI-Based Flood Prediction
-* GIS Mapping Support
-* Mobile Application Development
+### Frontend Development
+
+- React.js
+- Tailwind CSS
+- Dashboard UI Development
+- Data Visualization
+- Authentication Pages
+
+### Backend Development
+
+- REST API Development
+- Database Integration
+- Authentication & Authorization
+- Sensor Data Processing
+- Notification Services
+
+---
+
+## 🤝 Collaboration
+
+This repository is maintained as a collaborative Final Year Research Project.
+
+- Frontend development is managed within the `front-end` folder.
+- Backend development is managed within the `back-end` folder.
+- Team members contribute through GitHub collaboration and version control.
 
 ---
 
