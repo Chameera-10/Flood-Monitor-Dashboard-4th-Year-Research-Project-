@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.dashboard-card{
+  border-radius:20px;
+  padding:16px;
+  border:1px solid rgba(255,255,255,0.05);
+  box-shadow:0 10px 30px rgba(0,0,0,0.25);
+
+  transition:
+    transform 0.35s ease-in-out,
+    box-shadow 0.35s ease-in-out,
+    border-color 0.35s ease-in-out;
+
+  cursor:pointer;
+}
+
+.dashboard-card:hover{
+  transform:translateY(-6px) scale(1.02);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.35),
+    0 0 20px rgba(59,130,246,0.18);
+
+  border-color:rgba(255,255,255,0.12);
+}
+
+
+
+.sidebar-btn{
+          width:100%;
+          height:40px;
+          border-radius:12px;
+          display:flex;
+          align-items:center;
+          gap:12px;
+          padding:0 14px;
+          color:rgba(255,255,255,0.75);
+          transition:0.3s;
+          font-size:13px;
+        }
+
+        .sidebar-btn:hover{
+          background:#0d1c35;
+          color:white;
+        }
+
+        .dashboard-card{
+          border-radius:20px;
+          padding:16px;
+          border:1px solid rgba(255,255,255,0.05);
+          box-shadow:0 10px 30px rgba(0,0,0,0.25);
+        }
+
+        .alert-card{
+          display:flex;
+          align-items:center;
+          justify-content:space-between;
+          background:#0b1528;
+          border:1px solid rgba(255,255,255,0.05);
+          padding:10px;
+          border-radius:14px;
+        }
+
+        /* SCROLLBAR */
+
+        ::-webkit-scrollbar{
+          width:5px;
+        }
+
+        ::-webkit-scrollbar-track{
+          background:#081120;
+        }
+
+        ::-webkit-scrollbar-thumb{
+          background:#1f5eff;
+          border-radius:20px;
+        }
